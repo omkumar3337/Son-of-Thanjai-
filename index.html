@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Son of Thanjai - Chola Dynasty Action-Adventure Game</title>
+    <meta name="description"
+        content="Son of Thanjai is an action-adventure game set in the Chola dynasty, 1011 AD. Play as Vinnendhiran, a young prince pushed into the streets of Thanjai. Wishlist now.">
+    <meta name="keywords"
+        content="Son of Thanjai, Chola dynasty, Tamil game, action adventure, Thanjavur, indie game, historical RPG">
+    <meta name="author" content="Ayelet Studio">
+    <meta property="og:title" content="Son of Thanjai — Chola Dynasty Action-Adventure">
+    <meta property="og:description"
+        content="Can a kingdom be saved by its worst son? An action-adventure game set in the Chola dynasty, 1011 AD.">
+    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#0b0a08">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Inter:wght@300;400;500;600&family=Noto+Serif+Tamil:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap"
+        rel="stylesheet">
+
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ====== LOADING SCREEN ====== -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-emblem">
+                <img src="assets/images/logo-frame.jpg" alt="Son of Thanjai" class="loading-emblem-img">
+            </div>
+            <span class="loading-title">SON OF THANJAI</span>
+            <div class="loading-bar-wrap">
+                <div class="loading-bar" id="loading-bar"></div>
+            </div>
+            <span class="loading-sub">Loading the world of 1011 AD...</span>
+        </div>
+    </div>
+
+    <!-- ====== HEADER / NAVBAR ====== -->
+    <header class="navbar" id="navbar">
+        <div class="logo">SON OF THANJAI</div>
+        <nav class="nav-links" id="nav-links-desktop">
+            <a href="#game">The Game</a>
+            <a href="#characters">Characters</a>
+            <a href="#world">World</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#trailer">Trailer</a>
+            <a href="#features">Features</a>
+        </nav>
+        <div class="nav-actions">
+            <a href="https://discord.gg" class="btn-discord" target="_blank" rel="noopener">Join Discord</a>
+            <a href="#wishlist" class="btn-wishlist">Wishlist</a>
+        </div>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+    </header>
+
+    <!-- Mobile Nav -->
+    <div class="mobile-overlay" id="mobile-overlay">
+        <nav class="mobile-nav-links">
+            <a href="#game">The Game</a>
+            <a href="#characters">Characters</a>
+            <a href="#world">World</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#trailer">Trailer</a>
+            <a href="#features">Features</a>
+            <a href="#wishlist" class="mobile-wishlist">Wishlist Now</a>
+        </nav>
+    </div>
+
+    <!-- ====== HERO SECTION ====== -->
+    <section class="hero" id="game">
+        <canvas id="hero-canvas" class="hero-canvas"></canvas>
+        <div class="hero-gradient"></div>
+        <div class="hero-content">
+            <p class="tagline" data-aos="fade-up" data-aos-delay="200">AN ACTION-ADVENTURE GAME</p>
+            <h1 data-aos="fade-up" data-aos-delay="400">CAN A KINGDOM BE SAVED<br>BY ITS WORST SON?</h1>
+            <p class="hero-description" data-aos="fade-up" data-aos-delay="600">
+                The Chola empire is at its peak, and dying from inside. You are the young prince it cannot afford to
+                lose. Nineteen, untested, just stripped of everything and pushed into the streets of Thanjai.
+            </p>
+            <div class="hero-buttons" data-aos="fade-up" data-aos-delay="800">
+                <a href="#wishlist" class="btn-gold">Wishlist Now</a>
+                <a href="#trailer" class="btn-outline">Watch Trailer</a>
+            </div>
+        </div>
+        <div class="hero-scroll-hint" id="hero-scroll-hint">
+            <span>SCROLL</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ====== MARQUEE RIBBON ====== -->
+    <div class="marquee-ribbon">
+        <div class="marquee-track">
+            <span>SON OF THANJAI ◆ THE CHOLA DYNASTY ◆ 1011 AD ◆ AN ACTION-ADVENTURE GAME ◆ AYELET STUDIO ◆ </span>
+            <span>SON OF THANJAI ◆ THE CHOLA DYNASTY ◆ 1011 AD ◆ AN ACTION-ADVENTURE GAME ◆ AYELET STUDIO ◆ </span>
+        </div>
+    </div>
+
+    <!-- ====== CHARACTER SECTION ====== -->
+    <section class="character-section" id="characters">
+        <div class="section-intro" data-aos="fade-up">
+            <h2>HEIR TO EVERYTHING.<br>READY FOR NOTHING.</h2>
+            <p class="subheading">Meet Vinnendhiran</p>
+        </div>
+        <div class="character-container">
+            <div class="character-image-box" data-aos="fade-right" data-aos-delay="200">
+                <img src="assets/images/characters/vinnendhiran.png" alt="Vinnendhiran, the young Chola prince"
+                    class="character-img">
+            </div>
+            <div class="character-details" data-aos="fade-left" data-aos-delay="300">
+                <p>He's spent his whole life making a sport of disappointing everyone in the palace — his father, his
+                    tutors, the council of ministers who stopped saving him a seat at the royal assembly. One fateful
+                    day, he's pushed into the streets, stripped of his name and his power. For the first time, he sees
+                    the kingdom for what it actually is.</p>
+                <p class="highlight-text">When you pick up the controller, he's a spoilt prince; a disaster. By the time
+                    you put it down, you'd have decided what kind of king he becomes.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== WORLD SECTION ====== -->
+    <section class="world-section" id="world">
+        <div class="world-header" data-aos="fade-up">
+            <h2>THE WORLD DOESN'T PAUSE FOR YOU.</h2>
+            <p>Beyond Thanjai, the kingdom unfolds — the Kaveri's harvests, the open roads, the desert land past the
+                borders, the half-ruined temples in the hills. All of it living on its own clock.</p>
+        </div>
+
+        <div class="world-grid">
+            <div class="world-card" data-aos="fade-up" data-aos-delay="0">
+                <div class="card-img-wrap">
+                    <img src="assets/images/world/thanjai.png" alt="Thanjai city" class="card-img" loading="lazy">
+                </div>
+                <div class="card-meta"><span>01</span> <span class="tamil-text">தஞ்சாவூர்</span></div>
+                <h3>THANJAI, THE LOUD, LIVING CITY</h3>
+            </div>
+            <div class="world-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="card-img-wrap">
+                    <img src="assets/images/world/kaveri.png" alt="Kaveri farmlands" class="card-img" loading="lazy">
+                </div>
+                <div class="card-meta"><span>02</span> <span class="tamil-text">காவிரிக்கரை</span></div>
+                <h3>THE KAVERI FARMLANDS</h3>
+            </div>
+            <div class="world-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="card-img-wrap">
+                    <img src="assets/images/world/road.png" alt="The open road" class="card-img" loading="lazy">
+                </div>
+                <div class="card-meta"><span>03</span> <span class="tamil-text">பாதை</span></div>
+                <h3>THE OPEN ROAD</h3>
+            </div>
+            <div class="world-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="card-img-wrap">
+                    <img src="assets/images/world/paalai.png" alt="The Paalai wastes" class="card-img" loading="lazy">
+                </div>
+                <div class="card-meta"><span>04</span> <span class="tamil-text">பாலை</span></div>
+                <h3>THE PAALAI, THE WASTES</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== GALLERY SECTION ====== -->
+    <section class="gallery-section" id="gallery">
+        <div class="gallery-header" data-aos="fade-up">
+            <h2>A WORLD WORTH LOOKING AT.</h2>
+            <p>Screenshots from the Chola kingdom — every frame tells a story.</p>
+        </div>
+        <div class="gallery-slider" id="gallery-slider">
+            <div class="gallery-track" id="gallery-track">
+                <div class="gallery-slide">
+                    <img src="assets/images/gallery/temple.png" alt="The Great Temple of Thanjavur" class="gallery-img"
+                        loading="lazy">
+                    <div class="slide-caption"><span class="caption-num">01</span><span>The Great Temple of
+                            Thanjavur</span></div>
+                </div>
+                <div class="gallery-slide">
+                    <img src="assets/images/gallery/battle.png" alt="The Battle of Vengi" class="gallery-img"
+                        loading="lazy">
+                    <div class="slide-caption"><span class="caption-num">02</span><span>The Battle of Vengi</span></div>
+                </div>
+                <div class="gallery-slide">
+                    <img src="assets/images/gallery/palace.png" alt="The Royal Court" class="gallery-img"
+                        loading="lazy">
+                    <div class="slide-caption"><span class="caption-num">03</span><span>The Royal Court</span></div>
+                </div>
+                <div class="gallery-slide">
+                    <img src="assets/images/gallery/landscape.png" alt="The Chola Countryside" class="gallery-img"
+                        loading="lazy">
+                    <div class="slide-caption"><span class="caption-num">04</span><span>The Chola Countryside</span>
+                    </div>
+                </div>
+                <div class="gallery-slide">
+                    <img src="assets/images/hero-cinematic.png" alt="Kingdom at night" class="gallery-img"
+                        loading="lazy">
+                    <div class="slide-caption"><span class="caption-num">05</span><span>The Kingdom At Night</span>
+                    </div>
+                </div>
+                <div class="gallery-slide">
+                    <img src="assets/images/story-bg.jpg" alt="Horseback exploration" class="gallery-img"
+                        loading="lazy">
+                    <div class="slide-caption"><span class="caption-num">06</span><span>Riding Through The Fields</span>
+                    </div>
+                </div>
+            </div>
+            <button class="gal-btn gal-prev" id="gal-prev" aria-label="Previous">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M15 19l-7-7 7-7" />
+                </svg>
+            </button>
+            <button class="gal-btn gal-next" id="gal-next" aria-label="Next">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M9 5l7 7-7 7" />
+                </svg>
+            </button>
+            <div class="gal-counter" id="gal-counter"><span id="gal-current">01</span> / <span id="gal-total">06</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== TRAILER SECTION ====== -->
+    <section class="trailer-section" id="trailer">
+        <div class="trailer-header" data-aos="fade-up">
+            <h2>SEE IT IN MOTION.</h2>
+            <p>Official announcement trailer — captured in-engine.</p>
+        </div>
+        <div class="trailer-player-wrap" data-aos="zoom-in" data-aos-delay="200">
+            <div class="trailer-player">
+                <iframe 
+                    src="https://www.youtube.com/embed/V3HKrx1HZic?si=9j-JckayGLu_AWbR" 
+                    title="Son of Thanjai — Official Announcement Trailer" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    referrerpolicy="strict-origin-when-cross-origin" 
+                    allowfullscreen
+                    class="trailer-iframe">
+                </iframe>
+            </div>
+        </div>
+        <div class="trailer-cta" data-aos="fade-up" data-aos-delay="300">
+            <a href="https://youtu.be/V3HKrx1HZic?si=9j-JckayGLu_AWbR" target="_blank" rel="noopener" class="btn-youtube">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                WATCH FULL TRAILER ON YOUTUBE
+            </a>
+        </div>
+    </section>
+
+    <!-- ====== FEATURES SECTION ====== -->
+    <section class="features-section" id="features">
+        <div class="features-header" data-aos="fade-up">
+            <h2>WHAT YOU'LL DO IN THIS WORLD.</h2>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="0">
+                <span class="feature-num">01</span>
+                <h3>TINAI-BASED WORLD DESIGN</h3>
+                <p>The landscape is built on the ancient Tamil concept of Tinai — from the bustling temple markets of Thanjai to the arid Paalai wastes, each region reflects its own local culture, ecology, and people.</p>
+            </div>
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="80">
+                <span class="feature-num">02</span>
+                <h3>KALARIPAYATTU COMBAT</h3>
+                <p>The combat system is rooted in Kalaripayattu, one of the oldest martial arts in the world. Every stance, strike, and counter is drawn from this ancient South Indian discipline.</p>
+            </div>
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="160">
+                <span class="feature-num">03</span>
+                <h3>THE SURUL VAAL</h3>
+                <p>Wield the Surul Vaal — a traditional, flexible whip-sword that allows for wide, sweeping strikes against multiple enemies. A weapon unlike anything seen in gaming.</p>
+            </div>
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="0">
+                <span class="feature-num">04</span>
+                <h3>ENEMY MORALE SYSTEM</h3>
+                <p>Enemy groups dynamically react to battle. Frightening or eliminating key targets causes morale to drop — watch soldiers hesitate, flee, or surrender as fear spreads through the ranks.</p>
+            </div>
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="80">
+                <span class="feature-num">05</span>
+                <h3>NO HAND-HOLDING STEALTH</h3>
+                <p>No glowing enemy outlines. No radar pings. Eavesdrop on conversations, shadow your targets through crowds, and carefully observe your surroundings to survive.</p>
+            </div>
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="160">
+                <span class="feature-num">06</span>
+                <h3>NATIVE TAMIL VOICE ACTING</h3>
+                <p>Voiced entirely in native Tamil with multi-language subtitles. Screenplay, story, and dialogues by celebrated writer Dr. Madhan Karky, known for Baahubali and Endhiran.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== WISHLIST CTA ====== -->
+    <section class="wishlist-section" id="wishlist">
+        <div class="wishlist-inner" data-aos="fade-up">
+            <h2>THE STORY BEGINS WHEN YOU DECIDE.</h2>
+            <p>Wishlist Son of Thanjai and be the first to know when the gates of Thanjai open.</p>
+            <div class="wishlist-platforms">
+                <a href="#" class="platform-btn">PlayStation 5</a>
+                <a href="#" class="platform-btn">Xbox Series S|X</a>
+                <a href="#" class="platform-btn">Steam</a>
+                <a href="#" class="platform-btn">Epic Games Store</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====== FOOTER ====== -->
+    <footer class="site-footer" id="studio">
+        <div class="footer-top">
+            <h2>CRAFTED IN CHENNAI.<br>TOLD FOR THE WORLD.</h2>
+            <p>Ayelet Studio is a 30-person independent team building culturally grounded action-adventure games, rooted
+                in Tamil history, made for players everywhere.</p>
+        </div>
+        <hr class="footer-divider">
+        <div class="footer-links">
+            <div class="footer-column">
+                <h4>THE GAME</h4>
+                <a href="#">Join the community</a>
+                <a href="#">Get the fan kit</a>
+                <a href="#trailer">Watch trailer</a>
+            </div>
+            <div class="footer-column">
+                <h4>STUDIO</h4>
+                <a href="#">About Ayelet</a>
+                <a href="mailto:hello@ayelet.studio">hello@ayelet.studio</a>
+            </div>
+            <div class="footer-column">
+                <h4>WISHLIST</h4>
+                <a href="#">PlayStation 5</a>
+                <a href="#">Xbox Series S|X</a>
+                <a href="#">Steam</a>
+                <a href="#">Epic Games Store</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>SON OF THANJAI © 2026 AYELET STUDIO. ALL RIGHTS RESERVED. MADE WITH CARE IN CHENNAI</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
